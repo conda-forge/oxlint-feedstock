@@ -1,5 +1,5 @@
 context:
-  version: "1.95.0"
+  version: "1.96.0"
 
 package:
   name: oxlint
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/oxc-project/oxc/archive/oxlint_v${{ version }}.tar.gz
-  sha256: 471ffde9613a5c2e8263423ad702c4001c0aedcf98a679cdf9b7b1f136a33ee8
+  sha256: 60829396fe27619093e3f711cad6159fbf7f13f5dd53b54fd1c5ffea970f0ecb
 
 build:
   number: 0
